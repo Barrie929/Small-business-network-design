@@ -362,10 +362,3 @@ How each part was confirmed:
 - **ACLs are stateless.** Return traffic needs its own rules, which is why a stateful firewall is the next step for a real network.
 - **Rebuilding helps.** The second build went much faster, and the VPN worked first time because I knew where the mistakes happen.
 
-## Publishing checklist
-
-- [x] Removed secrets and identifying details (passwords and keys are `<PLACEHOLDERS>`, no password hashes or serial numbers)
-- [x] Added a README with setup and configuration details
-- [x] Checked screenshots (cropped, no usernames, file paths or secrets)
-- [x] Clearly labeled as a lab project
-- [x] `.pkt` files **not** uploaded (they store the VPN key in plain text)
